@@ -491,6 +491,7 @@
   "domains": {
     "default": "block",
     "entries": [
+      "autodesk.com",
       "qwen.ai",
       "zed.dev",
       "ampcode.com",
